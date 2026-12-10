@@ -33,7 +33,7 @@ Key Concepts: System prompts, behavioral design, dynamic assistant configuration
 
 Project: Multi-Role AI Assistant capable of switching personalities and configurations dynamically.
 
-[ ] Day 4: Tool Calling & Function Execution
+[x] Day 4: Tool Calling & Function Execution
 
 [ ] Day 5: Document Processing & Parsing
 
