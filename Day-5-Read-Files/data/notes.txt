@@ -1,0 +1,5 @@
+Python is one of the most popular programing language 
+
+It is easy to learn 
+
+Python is widely used in Artificial Intelligence 

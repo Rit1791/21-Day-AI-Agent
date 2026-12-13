@@ -35,7 +35,7 @@ Project: Multi-Role AI Assistant capable of switching personalities and configur
 
 [x] Day 4: Tool Calling & Function Execution
 
-[ ] Day 5: Document Processing & Parsing
+[x] Day 5: Document Processing & Parsing
 
 [ ] Day 6: Retrieval-Augmented Generation (RAG) Pipeline
 

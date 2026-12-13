@@ -1,0 +1,4 @@
+project nae : smart libaray system 
+proect duration : janurary 2026 to june 2026 
+programming language : python 
+database : postgres
