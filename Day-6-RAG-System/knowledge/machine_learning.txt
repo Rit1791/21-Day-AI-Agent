@@ -1,0 +1,3 @@
+machine learning is a branch of ai , 
+
+it enables computers to learn from data without being explicitly programmed
